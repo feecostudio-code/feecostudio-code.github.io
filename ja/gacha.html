@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上々物産 · 休憩室ガチャの提供割合 — feeco.studio</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fbfaf7; --fg:#24223a; --muted:#6b6880; --line:rgba(36,34,58,.12); --accent:#33467f; --note:rgba(51,70,127,.06); --band:rgba(36,34,58,.035); }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14131c; --fg:#e8e6f0; --muted:#a3a0b5; --line:rgba(255,255,255,.12); --accent:#9db4ff; --note:rgba(157,180,255,.08); --band:rgba(255,255,255,.04); } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "Noto Sans KR", "Noto Sans JP", sans-serif; line-height:1.75; color:var(--fg); background:var(--bg); -webkit-text-size-adjust:100%; word-break: keep-all; overflow-wrap:anywhere; }   /* 일본어도 keep-all: 말 중간(ごほう/び) 대신 ・ 、 에서 꺾인다 · 못 꺾으면 anywhere */
+  .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 72px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:18px; margin-bottom:22px; }
+  .brand { color:var(--accent); font-weight:700; font-size:.82rem; }
+  .lang { float:right; font-size:.86rem; }
+  h1 { font-size:1.6rem; margin:4px 0 0; }
+  h2 { font-size:1.12rem; margin:30px 0 8px; }
+  p, li { font-size:.97rem; } p { margin:8px 0; }
+  a { color:var(--accent); }
+  .note { background:var(--note); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0; }
+  .muted { color:var(--muted); font-size:.88rem; }
+  .nw, td.g { white-space:nowrap; }
+  @media (max-width: 420px) { th, td { padding:7px 4px; } table { font-size:.9rem; } }
+  table { width:100%; border-collapse:collapse; margin:8px 0 6px; font-size:.95rem; }
+  th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  th { color:var(--muted); font-weight:600; font-size:.86rem; }
+  td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric: tabular-nums; }
+  tbody tr:nth-child(even) { background:var(--band); }
+  footer { margin-top:36px; color:var(--muted); font-size:.84rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">feeco.studio · 上々物産<span class="lang"><a href="../gacha" hreflang="ko">한국어</a></span></div>
+    <h1>休憩室ガチャの提供割合</h1>
+  </header>
+  <div class="note">
+    <p>休憩室ガチャを回せます。<br>獲得できるのは着せ替えアイテムのみです<br>空気読み・好感度・スピードは変わりません</p>
+    <p>購入したチケット・無料チケット・広告視聴・ごほうびボックスのどれで引いても、提供割合は同じです</p>
+    <p class="muted">ゲーム内の「提供割合を見る」と同じ内容です · <span class="nw">対象バージョン：1.3.0以降</span> · <span class="nw">更新日：2026-12-19</span></p>
+  </div>
+  <h2>レアリティ別の提供割合</h2>
+  <table>
+    <thead><tr><th>レアリティ</th><th class="n">1回あたり</th><th class="n">数</th><th class="n">1つあたり</th></tr></thead>
+    <tbody>
+      <tr><td class="g">★ ノーマル</td><td class="n">60%</td><td class="n">20個</td><td class="n">3%</td></tr>
+      <tr><td class="g">★★ レア</td><td class="n">30%</td><td class="n">12個</td><td class="n">2.5%</td></tr>
+      <tr><td class="g">★★★ Sレア</td><td class="n">8%</td><td class="n">6個</td><td class="n">約1.33%</td></tr>
+      <tr><td class="g">★★★★ レジェンド</td><td class="n">2%</td><td class="n">2個</td><td class="n">1%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">2つのガチャの提供割合は同じで、出るアイテムだけが違います<br>ごほうびボックスも同じ割合です</p>
+  <h2>天井 · 重複 · 交換所</h2>
+  <p>天井 · このガチャでSレア以上が19回連続で<br>出なかった場合、20回目はSレア以上が確定します<br>（Sレア80% · レジェンド20%）</p>
+  <p class="muted">回数ごとのSレア以上：1〜19回目 10% · 20回目 100%<br>（Sレア以上が出たら1回目から数え直し）</p>
+  <p>重複 · 引くたびにスタンプ1個、入手済みのアイテムが出たらさらに1個</p>
+  <p>交換所 · スタンプで好きなアイテムと交換できます<br><span class="muted">ノーマル10 · レア30 · Sレア60 · レジェンド100個</span><br>欲しいレジェンドも、ガチャを100回引けばスタンプ交換で必ず入手できます</p>
+  <h2>着せ替えガチャ · アイテム別の提供割合</h2>
+  <table>
+    <colgroup><col style="width:48%"><col style="width:34%"><col style="width:18%"></colgroup>
+    <thead><tr><th>アイテム名</th><th>レアリティ</th><th class="n">1回あたり</th></tr></thead>
+    <tbody>
+      <tr><td>くせ毛</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ストレートロング</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ポニーテール</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ハーフアップ</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>赤茶色</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ダークネイビー</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>栗色</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>上々マグカップ</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ヘッドセット</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>書類カバン</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>傘</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>耳にかけたペン</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>手帳</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>コーヒーキャリア</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>赤ストライプ</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>青ドット</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>グリーン</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>紺チェック</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>グレーニット</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>茶色</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ウェーブボブ</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>三つ編み</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>お団子ヘア</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>桜ピンク</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>水色</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>頭にの​せたサングラス</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>ベレー帽</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>花束</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>手に持ったノートPC</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>星柄</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>ピンクドット</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>上々チェック</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>ウルフカット</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>リーゼント</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>銀髪</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>ニット帽</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>ねこ耳カチューシャ</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>黄金の​ネクタイ</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>会長風オールバック</td><td><span class="nw">★★★★</span> <span class="nw">レジェンド</span></td><td class="n">1%</td></tr>
+      <tr><td>黄金の​社員証</td><td><span class="nw">★★★★</span> <span class="nw">レジェンド</span></td><td class="n">1%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">1回あたりの提供割合です<br>20回目（天井）はSレア1つあたり約13.33%<br>レジェンド1つあたり10%</p>
+  <h2>デスクガチャ · アイテム別の提供割合</h2>
+  <table>
+    <colgroup><col style="width:48%"><col style="width:34%"><col style="width:18%"></colgroup>
+    <thead><tr><th>アイテム名</th><th>レアリティ</th><th class="n">1回あたり</th></tr></thead>
+    <tbody>
+      <tr><td>ノートPC</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ハートの​マグカップ</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>多肉植物</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ペン立て</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>書類トレー</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>付せん</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>置き時計</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>卓上扇風機</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ねこの​ぬいぐるみ</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ミニサボテン</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>キャンディーの​瓶</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>ねこの​リストレスト</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>パステルの​デスクマット</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>メモ付き​パーティション</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>写真付き​パーティション</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>予定表付き​パーティション</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>水色の​パーティション</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>加湿器</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>傘立て</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>空気清浄機</td><td><span class="nw">★</span> <span class="nw">ノーマル</span></td><td class="n">3%</td></tr>
+      <tr><td>白いデスク</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>木製デスク</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>縦型モニター</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>透明モニター</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>お祝いの​胡蝶蘭</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>金魚鉢</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>ミニ噴水</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>ラジオ</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>丸いキーの​キーボード</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>木製キーボード</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>桜の​パーティション</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>モンステラ</td><td><span class="nw">★★</span> <span class="nw">レア</span></td><td class="n">2.5%</td></tr>
+      <tr><td>スタンディングデスク</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>曲面モニター</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>レトロモニター</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>虹色に光るキーボード</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>電飾付き​パーティション</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>コーヒーマシン</td><td><span class="nw">★★★</span> <span class="nw">Sレア</span></td><td class="n">約1.33%</td></tr>
+      <tr><td>大理石の​デスク</td><td><span class="nw">★★★★</span> <span class="nw">レジェンド</span></td><td class="n">1%</td></tr>
+      <tr><td>黄金の​地球儀</td><td><span class="nw">★★★★</span> <span class="nw">レジェンド</span></td><td class="n">1%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">1回あたりの提供割合です<br>20回目（天井）はSレア1つあたり約13.33%<br>レジェンド1つあたり10%</p>
+  <p class="muted">※各提供割合は​小数第3位を​四捨五入して​表示しているため、合計が100％に​ならない場合があります</p>
+  <footer>お問い合わせ: <a href="../support">サポート</a> · &copy; 2026 feeco.studio</footer>
+</div>
+</body>
+</html>
