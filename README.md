@@ -6,11 +6,18 @@ feeco.studio 게임이 읽는 작은 설정 파일과 스토어 링크 (GitHub P
 |---|---|---|
 | `bb/index.html` | https://feecostudio-code.github.io/bb/ | 봉봉물산 스마트 링크 - 기기에 맞는 스토어로 바로 보냄 (아래) |
 | `bb/update.json` | https://feecostudio-code.github.io/bb/update.json | 봉봉물산 권장 · 강제 업데이트 값 (앱 `Classes/app/UpdateCheck`) |
+| `index.html` | https://feecostudio-code.github.io/ | 첫 화면 - 스토어 등록의 '웹사이트' |
+| `privacy.html` · `ja/privacy.html` | /privacy · /ja/privacy | 개인정보처리방침 한 · 일 (같은 내용, 한쪽을 고치면 같은 날 다른 쪽도) |
+| `support.html` | /support | 고객 지원 (한 · 일 한 페이지) - App Store 지원 URL |
+| `gacha.html` · `ja/gacha.html` | /gacha · /ja/gacha | 봉봉물산 휴게실 뽑기 확률 - BBCompany `tools/odds_page/make_odds_page.py` 로 만든다. 손으로 고치지 않는다 |
+| `app-ads.txt` | /app-ads.txt | **지우지 않는다.** AdMob 이 스토어 등록 웹사이트의 루트에서 읽는다 |
 
 - 값 뜻 · 언제 올리는지는 BBCompany 저장소 `HANDOFF.md` '업데이트 확인 값'.
 - 고친 뒤 `python3 -m json.tool bb/update.json` 으로 확인하고 푸시. 깨진 JSON 이면 아무에게도 창이 안 뜬다.
 - 반영까지 GitHub 캐시 10분 + 앱이 받아 둔 값 최대 6시간.
-- 법적 고지(개인정보 처리방침 · app-ads.txt)는 여기 두지 않는다 - Firebase Hosting `feeco-legal`.
+- 법적 고지 · 뽑기 확률도 여기 둔다 (2026-12-19 사용자: Firebase 무료 전송량이 넘으면 사이트가 꺼지므로 GitHub 로).
+  예전 주소 feeco-legal.web.app (Firebase, `../feeco-legal`) 은 1.2.x 앱 · 스토어가 가리키므로 그대로 둔다. 두 곳 글은 같게 고친다.
+- 주소에 `.html` 을 붙이지 않아도 열린다. 끝에 `/` 를 붙이면 404 - 스토어에는 끝 슬래시 없이 적는다.
 
 ## 스마트 링크 `/bb/`
 

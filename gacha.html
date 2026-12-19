@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>봉봉물산 · 휴게실 뽑기 확률 — feeco.studio</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fbfaf7; --fg:#24223a; --muted:#6b6880; --line:rgba(36,34,58,.12); --accent:#33467f; --note:rgba(51,70,127,.06); --band:rgba(36,34,58,.035); }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14131c; --fg:#e8e6f0; --muted:#a3a0b5; --line:rgba(255,255,255,.12); --accent:#9db4ff; --note:rgba(157,180,255,.08); --band:rgba(255,255,255,.04); } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "Noto Sans KR", "Noto Sans JP", sans-serif; line-height:1.75; color:var(--fg); background:var(--bg); -webkit-text-size-adjust:100%; word-break: keep-all; overflow-wrap:anywhere; }   /* 일본어도 keep-all: 말 중간(ごほう/び) 대신 ・ 、 에서 꺾인다 · 못 꺾으면 anywhere */
+  .wrap { max-width: 760px; margin: 0 auto; padding: 36px 20px 72px; }
+  header { border-bottom:1px solid var(--line); padding-bottom:18px; margin-bottom:22px; }
+  .brand { color:var(--accent); font-weight:700; font-size:.82rem; }
+  .lang { float:right; font-size:.86rem; }
+  h1 { font-size:1.6rem; margin:4px 0 0; }
+  h2 { font-size:1.12rem; margin:30px 0 8px; }
+  p, li { font-size:.97rem; } p { margin:8px 0; }
+  a { color:var(--accent); }
+  .note { background:var(--note); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:14px 0; }
+  .muted { color:var(--muted); font-size:.88rem; }
+  .nw, td.g { white-space:nowrap; }
+  @media (max-width: 420px) { th, td { padding:7px 4px; } table { font-size:.9rem; } }
+  table { width:100%; border-collapse:collapse; margin:8px 0 6px; font-size:.95rem; }
+  th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  th { color:var(--muted); font-weight:600; font-size:.86rem; }
+  td.n, th.n { text-align:right; white-space:nowrap; font-variant-numeric: tabular-nums; }
+  tbody tr:nth-child(even) { background:var(--band); }
+  footer { margin-top:36px; color:var(--muted); font-size:.84rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">feeco.studio · 봉봉물산<span class="lang"><a href="./ja/gacha" hreflang="ja">日本語</a></span></div>
+    <h1>휴게실 뽑기 확률</h1>
+  </header>
+  <div class="note">
+    <p>휴게실 뽑기를 돌려요.<br>나오는 것은 꾸미기만이에요<br>눈치 · 호감 · 속도는 그대로예요</p>
+    <p>산 뽑기권 · 무료 뽑기권 · 광고 보기 · 선물 상자,<br>어느 것으로 뽑아도 확률은 같아요</p>
+    <p class="muted">게임 안 &#x27;확률 보기&#x27;와 같은 내용이에요 · <span class="nw">적용 버전 1.3.0부터</span> · <span class="nw">고친 날 2026-12-19</span></p>
+  </div>
+  <h2>등급별 확률</h2>
+  <table>
+    <thead><tr><th>등급</th><th class="n">한 번에</th><th class="n">개수</th><th class="n">하나마다</th></tr></thead>
+    <tbody>
+      <tr><td class="g">★ 보통</td><td class="n">60%</td><td class="n">20개</td><td class="n">3%</td></tr>
+      <tr><td class="g">★★ 좋음</td><td class="n">30%</td><td class="n">12개</td><td class="n">2.5%</td></tr>
+      <tr><td class="g">★★★ 귀함</td><td class="n">8%</td><td class="n">6개</td><td class="n">약 1.33%</td></tr>
+      <tr><td class="g">★★★★ 전설</td><td class="n">2%</td><td class="n">2개</td><td class="n">1%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">두 뽑기 확률은 같고 나오는 것만 달라요<br>선물 상자도 같은 확률</p>
+  <h2>천장 · 겹치면 · 교환소</h2>
+  <p>천장 · 이 뽑기에서 19번 연속 귀함 이상이 안 나오면<br>20번째는 귀함 이상이에요 (귀함 80% · 전설 20%)</p>
+  <p class="muted">횟수별 귀함 이상: 1~19번째 10% · 20번째 100%<br>(귀함 이상이 나오면 1번째부터 다시)</p>
+  <p>겹치면 · 뽑을 때마다 도장 1개, 이미 있는 것이면 1개 더</p>
+  <p>교환소 · 도장으로 원하는 것을 골라 받아요<br><span class="muted">보통 10 · 좋음 30 · 귀함 60 · 전설 100개</span><br>원하는 전설 하나도 뽑기 100번이면 꼭 받을 수 있어요</p>
+  <h2>외형 뽑기 · 하나씩 확률</h2>
+  <table>
+    <colgroup><col style="width:48%"><col style="width:34%"><col style="width:18%"></colgroup>
+    <thead><tr><th>이름</th><th>등급</th><th class="n">한 번에</th></tr></thead>
+    <tbody>
+      <tr><td>곱슬머리</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>긴 생머리</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>포니테일</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>반묶음</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>적갈색</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>짙은 남색</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>밤색</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>봉봉 머그컵</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>헤드셋</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>서류 가방</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>우산</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>귀에 꽂은 펜</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>수첩</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>커피 캐리어</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>빨강 줄무늬</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>파랑 물방울</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>초록</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>남색 체크</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>회색 니트</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>갈색</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>웨이브 단발</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>땋은 머리</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>번 머리</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>벚꽃 분홍</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>하늘색</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>머리 위 선글라스</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>베레모</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>꽃다발</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>랩탑</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>별무늬</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>분홍 물방울</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>봉봉 체크</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>울프컷</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>리젠트</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>은발</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>털모자</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>고양이 머리띠</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>황금 넥타이</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>회장님 올백</td><td><span class="nw">★★★★</span> <span class="nw">전설</span></td><td class="n">1%</td></tr>
+      <tr><td>황금 사원증</td><td><span class="nw">★★★★</span> <span class="nw">전설</span></td><td class="n">1%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">한 번에 나올 확률이에요<br>20번째(천장)에는 귀함 하나마다 약 13.33%<br>전설 하나마다 10%</p>
+  <h2>책상 뽑기 · 하나씩 확률</h2>
+  <table>
+    <colgroup><col style="width:48%"><col style="width:34%"><col style="width:18%"></colgroup>
+    <thead><tr><th>이름</th><th>등급</th><th class="n">한 번에</th></tr></thead>
+    <tbody>
+      <tr><td>노트북</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>하트 머그컵</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>다육이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>연필꽂이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>서류함</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>포스트잇</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>탁상시계</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>탁상 선풍기</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>고양이 인형</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>미니 선인장</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>사탕 병</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>고양이 손목 받침</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>파스텔 데스크 매트</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>메모 칸막이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>사진 칸막이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>일정표 칸막이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>하늘색 칸막이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>가습기</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>우산꽂이</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>공기청정기</td><td><span class="nw">★</span> <span class="nw">보통</span></td><td class="n">3%</td></tr>
+      <tr><td>흰 책상</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>원목 책상</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>세로 모니터</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>투명 모니터</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>축하 난초</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>어항</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>미니 분수</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>라디오</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>둥근 키캡 키보드</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>나무 키보드</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>벚꽃 칸막이</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>몬스테라</td><td><span class="nw">★★</span> <span class="nw">좋음</span></td><td class="n">2.5%</td></tr>
+      <tr><td>스탠딩 책상</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>곡면 모니터</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>옛날 모니터</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>무지개 빛 키보드</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>전구 칸막이</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>커피 머신</td><td><span class="nw">★★★</span> <span class="nw">귀함</span></td><td class="n">약 1.33%</td></tr>
+      <tr><td>대리석 책상</td><td><span class="nw">★★★★</span> <span class="nw">전설</span></td><td class="n">1%</td></tr>
+      <tr><td>황금 지구본</td><td><span class="nw">★★★★</span> <span class="nw">전설</span></td><td class="n">1%</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">한 번에 나올 확률이에요<br>20번째(천장)에는 귀함 하나마다 약 13.33%<br>전설 하나마다 10%</p>
+  <p class="muted">※ 확률은 소수 셋째 자리에서 반올림해서<br>모두 더해도 100%가 안 될 수 있어요</p>
+  <footer>문의: <a href="./support">고객 지원</a> · &copy; 2026 feeco.studio</footer>
+</div>
+</body>
+</html>
