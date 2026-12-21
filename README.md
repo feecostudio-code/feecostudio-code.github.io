@@ -9,7 +9,7 @@ feeco.studio 게임이 읽는 작은 설정 파일과 스토어 링크 (GitHub P
 | `index.html` | https://feecostudio-code.github.io/ | 첫 화면 - 스토어 등록의 '웹사이트' |
 | `privacy.html` · `ja/privacy.html` | /privacy · /ja/privacy | 개인정보처리방침 한 · 일 (같은 내용, 한쪽을 고치면 같은 날 다른 쪽도) |
 | `support.html` | /support | 고객 지원 (한 · 일 한 페이지) - App Store 지원 URL |
-| `gacha.html` · `ja/gacha.html` | /gacha · /ja/gacha | 봉봉물산 휴게실 뽑기 확률 - BBCompany `tools/odds_page/make_odds_page.py` 로 만든다. 손으로 고치지 않는다 |
+| `gacha.html` · `ja/gacha.html` · `zh-tw/gacha.html` | /gacha · /ja/gacha · /zh-tw/gacha | 봉봉물산 꾸미기 뽑기 확률 (한 · 일 · 대만) - BBCompany `tools/odds_page/make_odds_page.py` 로 만든다. 손으로 고치지 않는다 |
 | `app-ads.txt` | /app-ads.txt | **지우지 않는다.** AdMob 이 스토어 등록 웹사이트의 루트에서 읽는다 |
 
 - 값 뜻 · 언제 올리는지는 BBCompany 저장소 `HANDOFF.md` '업데이트 확인 값'.
