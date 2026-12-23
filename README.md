@@ -6,6 +6,7 @@ feeco.studio 게임이 읽는 작은 설정 파일과 스토어 링크 (GitHub P
 |---|---|---|
 | `bb/index.html` | https://feecostudio-code.github.io/bb/ | 봉봉물산 스마트 링크 - 기기에 맞는 스토어로 바로 보냄 (아래) |
 | `bb/update.json` | https://feecostudio-code.github.io/bb/update.json | 봉봉물산 권장 · 강제 업데이트 값 (앱 `Classes/app/UpdateCheck`) |
+| `bb/notice.json` · `bb/notice/*.png` | https://feecostudio-code.github.io/bb/notice.json | 봉봉물산 공지창 (앱 `Classes/app/Notice`, 1.3.1 부터). 원본은 BBCompany `store/notice/bb/` - 거기서 고쳐 복사. 그림 이름을 바꾸면 새로 받는다 |
 | `index.html` | https://feecostudio-code.github.io/ | 첫 화면 - 스토어 등록의 '웹사이트' |
 | `privacy.html` · `ja/privacy.html` | /privacy · /ja/privacy | 개인정보처리방침 한 · 일 (같은 내용, 한쪽을 고치면 같은 날 다른 쪽도) |
 | `support.html` | /support | 고객 지원 (한 · 일 한 페이지) - App Store 지원 URL |
