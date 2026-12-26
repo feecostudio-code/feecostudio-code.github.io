@@ -1,5 +1,5 @@
 {
-  "ios":     { "min_build": 14, "latest_build": 20, "latest_version": "1.4.0" },
+  "ios":     { "min_build": 23, "latest_build": 23, "latest_version": "1.4.1" },
   "android": { "min_build": 23, "latest_build": 23, "latest_version": "1.4.1" },
   "browse":  { "like_counts": ["ko", "ja", "zh"] }
 }
